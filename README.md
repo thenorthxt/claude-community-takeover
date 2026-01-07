@@ -1,7 +1,7 @@
 # claude-community-takeover
 Community-led AI experiments inspired by Claude. Open-source. Meme-native.
 
-# 🔥 Claude Community Takeover
+#  Claude Community Takeover
 
 Claude Community Takeover is a community-led open-source experiment inspired by the Claude AI ecosystem.
 
@@ -11,7 +11,7 @@ Just code, agents, ideas, and memes.
 
 ---
 
-## 🧠 What is this?
+##  What is this?
 
 This repository explores:
 - AI agents & automation
@@ -26,7 +26,7 @@ This is a community takeover.
 
 ---
 
-## 🌀 Philosophy
+##  Philosophy
 
 - Open-source first
 - Community over control
@@ -38,7 +38,7 @@ If it breaks, it forks.
 
 ---
 
-## 🪙 Meme Coin Culture
+##  Meme Coin Culture
 
 Inspired by meme coin ecosystems like autonomous flywheels and AI-native tokens.
 
@@ -46,7 +46,7 @@ Narrative is part of the protocol.
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This project is not affiliated with Anthropic or Claude.
 Not financial advice.
