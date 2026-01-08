@@ -46,10 +46,4 @@ Narrative is part of the protocol.
 
 ---
 
-##  Disclaimer
 
-This project is not affiliated with Anthropic or Claude.
-Not financial advice.
-Use at your own risk.
-
-Builders only.
